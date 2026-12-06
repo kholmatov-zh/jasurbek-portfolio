@@ -58,11 +58,11 @@
   445525555555555
 
 `;
-  // The supplied palette's dark-page colours, followed by the two scan levels.
+  // Portfolio colours followed by the two scan levels.
   const palette = [
-    '#808080', '#FFFFFF', '#808080', '#FFFFFF', '#808080', '#FFFFFF', '#808080', '#FFFFFF',
-    '#FC4C13', '#FFFFFF', '#FC4C13', '#FFFFFF', '#FC4C13', '#FFFFFF', '#FC4C13', '#FFFFFF',
-    '#FFFFFF', '#FC4C13', '#FFFFFF', '#FC4C13', '#FFFFFF', '#FC4C13', '#FFFFFF', '#FC4C13',
+    '#9ab4e6', '#e2edff', '#9ab4e6', '#e2edff', '#9ab4e6', '#e2edff', '#9ab4e6', '#e2edff',
+    '#ffaa00', '#ff001e', '#ffaa00', '#ff001e', '#ffaa00', '#ff001e', '#ffaa00', '#ff001e',
+    '#f5f6ff', '#ffaa00', '#f5f6ff', '#ffaa00', '#f5f6ff', '#ffaa00', '#f5f6ff', '#ffaa00',
   ];
   const lines = text => {
     const source = text.slice(1, -1).split('\n');

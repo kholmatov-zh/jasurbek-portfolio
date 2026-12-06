@@ -1,130 +1,607 @@
-const translations={
- ru:{skip:'К содержанию',name:'Холматов Жасурбек',navWork:'Проекты',navAbout:'Обо мне',navContact:'Контакты',heroLine1:'Идеи становятся',heroLine2:'приложениями.',heroDesc:'Мобильные приложения, игры и эксперименты с ИИ. Здесь собраны личные проекты и результаты работы.',viewWork:'Смотреть проекты',getInTouch:'Связаться',scroll:'ЛИСТАЙ ДАЛЬШЕ',workEyebrow:'01 / ПРОЕКТЫ',workTitle:'Из идеи — в интерфейс.',workSubtitle:'Приложения, эксперименты и то, что я создаю по пути.',mobileGame:'Мобильная игра',vexoDesc:'Неоновый мир, яркий персонаж и движение. Мобильная игра с собственным визуальным характером.',viewScreens:'Смотреть экраны',vexoNote:'МЕНЮ / ИГРОВОЙ ЭКРАН / ВИЗУАЛЬНЫЙ СТИЛЬ',screenPending:'Оригинальные экраны скоро',visualStudy:'Визуальный эскиз по скриншотам',realProject:'ЛИЧНЫЙ ПРОЕКТ / VEXO',interfaceDemo:'Демо интерфейса',quantumDesc:'Концепция цифрового рабочего пространства. Офис как интерфейс: рабочие зоны, комната отдыха и внимание к деталям.',openDemo:'Открыть демо',inProgress:'Кейс готовится',dasturxanDesc:'Ещё один проект в моём портфолио. Подробности, экраны и история разработки появятся здесь позже.',caseSoon:'Материалы скоро',aboutEyebrow:'02 / ОБО МНЕ',practiceEyebrow:'03 / НАПРАВЛЕНИЯ',practiceTitle:'Технологии с задачей.',practiceSubtitle:'Инструменты меняются. Интерес к созданию остаётся.',mobileTitle:'Мобильная разработка',mobileDesc:'Приложения для Android и iOS. Интерфейсы, взаимодействия и логика продукта.',flutterDesc:'Кроссплатформенная разработка и единый подход к интерфейсу на разных устройствах.',aiDesc:'Исследую агентные сценарии и способы встроить ИИ в рабочие процессы и продукты.',contactEyebrow:'04 / КОНТАКТЫ',contactTitle:'Контакты',contactDesc:'Всегда интересно познакомиться с людьми, которым нравится создавать новое.',email:'Почта',backTop:'Наверх',galleryTitle:'Экраны проекта',galleryPending:'Загрузка, главное меню, рекорд и игровой процесс.',loadingScreen:'Загрузка',menuScreen:'Главное меню',gameScreen:'Игровой экран',recordScreen:'Рекорд'},
- en:{skip:'Skip to content',name:'Jasurbek Kholmatov',navWork:'Work',navAbout:'About',navContact:'Contact',heroLine1:'Ideas become',heroLine2:'applications.',heroDesc:'Mobile applications, games, and experiments with AI. A collection of personal projects and work.',viewWork:'Explore my work',getInTouch:'Get in touch',scroll:'SCROLL TO EXPLORE',workEyebrow:'01 / SELECTED WORK',workTitle:'From an idea to an interface.',workSubtitle:'Applications, experiments, and things I’m building along the way.',mobileGame:'Mobile game',vexoDesc:'A neon world, a bright character, and movement. A mobile game with a visual character of its own.',viewScreens:'Explore the screens',vexoNote:'MENU / GAMEPLAY / VISUAL DIRECTION',screenPending:'Original screens coming soon',visualStudy:'Visual study based on screenshots',realProject:'PERSONAL PROJECT / VEXO',interfaceDemo:'Interface demo',quantumDesc:'A concept for a digital workspace. An office as an interface: work areas, a break room, and attention to detail.',openDemo:'Open the demo',inProgress:'Case study in progress',dasturxanDesc:'Another project in my portfolio. Details, screens, and the story behind it will appear here soon.',caseSoon:'More to come',aboutEyebrow:'02 / ABOUT ME',practiceEyebrow:'03 / WHAT I DO',practiceTitle:'Technology with a purpose.',practiceSubtitle:'Tools change. The drive to create stays.',mobileTitle:'Mobile development',mobileDesc:'Applications for Android and iOS. Interfaces, interactions, and product logic.',flutterDesc:'Cross-platform development and a consistent approach to interfaces across devices.',aiDesc:'Exploring agent workflows and ways to bring AI into processes and products.',contactEyebrow:'04 / GET IN TOUCH',contactTitle:'Have an idea?\nLet’s talk.',contactDesc:'Always interested in meeting people who enjoy creating something new.',email:'Email',backTop:'Back to top',galleryTitle:'Project screens',galleryPending:'Loading, main menu, high score, and gameplay.',loadingScreen:'Loading',menuScreen:'Main menu',gameScreen:'Gameplay',recordScreen:'High score'},
- uz:{skip:'Asosiy mazmunga o‘tish',name:'Xolmatov Jasurbek',navWork:'Loyihalar',navAbout:'Men haqimda',navContact:'Bog‘lanish',heroLine1:'G‘oyalar ilovaga',heroLine2:'aylanadi.',heroDesc:'Mobil ilovalar, o‘yinlar va sun’iy intellekt bilan tajribalar. Bu yerda shaxsiy loyihalar va ish natijalari jamlangan.',viewWork:'Loyihalarni ko‘rish',getInTouch:'Bog‘lanish',scroll:'DAVOM ETISH UCHUN PASTGA',workEyebrow:'01 / LOYIHALAR',workTitle:'G‘oyadan interfeysgacha.',workSubtitle:'Ilovalar, tajribalar va yaratish jarayonidagi ishlarim.',mobileGame:'Mobil o‘yin',vexoDesc:'Neon olam, yorqin qahramon va harakat. O‘ziga xos vizual uslubga ega mobil o‘yin.',viewScreens:'Ekranlarni ko‘rish',vexoNote:'MENYU / O‘YIN JARAYONI / VIZUAL USLUB',screenPending:'Asl ekranlar tez orada',visualStudy:'Skrinshotlar asosidagi vizual eskiz',realProject:'SHAXSIY LOYIHA / VEXO',interfaceDemo:'Interfeys namoyishi',quantumDesc:'Raqamli ish muhiti konsepsiyasi. Ofis — interfeys sifatida: ish joylari, dam olish xonasi va detallarga e’tibor.',openDemo:'Demoni ochish',inProgress:'Loyiha tavsifi tayyorlanmoqda',dasturxanDesc:'Portfoliomdagi yana bir loyiha. Tafsilotlar, ekranlar va yaratilish tarixi keyinroq shu yerda paydo bo‘ladi.',caseSoon:'Tez orada',aboutEyebrow:'02 / MEN HAQIMDA',practiceEyebrow:'03 / YO‘NALISHLAR',practiceTitle:'Maqsadga xizmat qiluvchi texnologiya.',practiceSubtitle:'Vositalar o‘zgaradi. Yaratishga qiziqish qoladi.',mobileTitle:'Mobil dasturlash',mobileDesc:'Android va iOS ilovalari. Interfeyslar, o‘zaro aloqalar va mahsulot mantig‘i.',flutterDesc:'Turli qurilmalarda yagona interfeys yondashuvi va krossplatformali dasturlash.',aiDesc:'Agentlar bilan ishlash ssenariylari hamda sun’iy intellektni jarayon va mahsulotlarga qo‘shish imkoniyatlarini o‘rganaman.',contactEyebrow:'04 / BOG‘LANISH',contactTitle:'G‘oyangiz bormi?\nKeling, gaplashamiz.',contactDesc:'Yangi narsalar yaratishni yoqtiradigan insonlar bilan tanishish doim qiziq.',email:'Elektron pochta',backTop:'Yuqoriga',galleryTitle:'Loyiha ekranlari',galleryPending:'Yuklanish, asosiy menyu, rekord va o‘yin jarayoni.',loadingScreen:'Yuklanish',menuScreen:'Asosiy menyu',gameScreen:'O‘yin jarayoni',recordScreen:'Rekord'}
+const translations = {
+  "ru": {
+    "orderTitle": "Заказать продукт",
+    "orderIntro": "Опишите проект, чтобы подготовить заявку на разработку. Поля со звёздочкой обязательны.",
+    "orderType": "Тип проекта",
+    "orderChooseType": "Выберите тип проекта",
+    "orderWebsite": "Сайт",
+    "orderApp": "Приложение",
+    "orderCategory": "Категория сайта",
+    "orderChooseCategory": "Выберите категорию",
+    "orderLanding": "Лендинг",
+    "orderPortfolio": "Портфолио",
+    "orderBusiness": "Сайт компании",
+    "orderStore": "Интернет-магазин",
+    "orderWebApp": "Веб-сервис",
+    "orderOther": "Другое",
+    "orderPlatform": "Платформа",
+    "orderUndecided": "Пока не определился",
+    "orderPages": "Количество страниц",
+    "orderScreens": "Количество экранов",
+    "orderDeadline": "Желаемый дедлайн",
+    "orderBrief": "Техническое задание",
+    "orderBriefHint": "Укажите цель проекта, основные функции и что уже готово.",
+    "orderReferences": "Примеры или ссылка на ТЗ",
+    "orderReferencesHint": "Можно добавить ссылки на похожие проекты, макеты или документы.",
+    "orderContact": "Как с вами связаться",
+    "orderPrepare": "Подготовить заявку",
+    "orderDraftTitle": "Черновик заявки",
+    "orderDraftHint": "Проверьте текст и отправьте письмо из своего почтового приложения.",
+    "orderLongDraftHint": "Скопируйте текст заявки и вставьте его в письмо. Длинный текст может обрезаться при открытии почты.",
+    "orderOpenEmail": "Открыть письмо",
+    "orderCopy": "Скопировать заявку",
+    "orderCopied": "Текст заявки скопирован.",
+    "orderCopyManual": "Текст выделен. Скопируйте его с клавиатуры или через меню устройства.",
+    "orderBriefRequired": "Добавьте описание проекта.",
+    "orderSubject": "Заявка на разработку",
+    "cndpixType": "Стратегия для Android",
+    "cndpixDesc": "Пиксельная стратегия в реальном времени. Строй базу, управляй отрядами и проходи миссии в пустынных каньонах.",
+    "cndpixRewards": "Ежедневные награды",
+    "cndpixCampaign": "Кампания",
+    "skip": "К содержанию",
+    "name": "Холматов Жасурбек",
+    "navWork": "Проекты",
+    "navAbout": "Обо мне",
+    "navContact": "Контакты",
+    "languageLabel": "Язык",
+    "heroTitle": "Мобильные приложения,",
+    "heroHighlight": "веб и ИИ.",
+    "heroDesc": "От первых идей до работающего интерфейса. Личные проекты и эксперименты в разработке.",
+    "viewWork": "Смотреть проекты",
+    "asciiLabel": "ASCII-логотип",
+    "workHeading": "Избранные проекты",
+    "mobileGame": "Мобильная игра",
+    "vexoDesc": "Неоновый мир, яркий персонаж и движение. Мобильная игра с собственным визуальным характером.",
+    "viewScreens": "Смотреть экраны",
+    "restaurantMenu": "Онлайн-меню",
+    "dasturxanDesc": "Онлайн-меню для ресторанов Узбекистана. Блюда, фотографии и цены — по одному QR-коду, прямо в телефоне гостя.",
+    "openWebsite": "Открыть сайт",
+    "interfaceDemo": "Демо интерфейса",
+    "quantumDesc": "Концепция цифрового рабочего пространства. Офис как интерфейс: рабочие зоны, комната отдыха и внимание к деталям.",
+    "openDemo": "Открыть демо",
+    "tihoType": "Приложение для iOS",
+    "tihoDesc": "Погода в спокойном ритме. Прогноз на ближайшие часы и неделю, любимые города и мягкие светлая и тёмная темы — в приложении для iOS.",
+    "aboutLead": "Разрабатываю мобильные приложения для Android и iOS, игры, сайты и Telegram-ботов.",
+    "aboutApproach": "Беру проект с нуля и веду его от первых эскизов и разработки до тестирования на устройстве.",
+    "yearsExperience": "Года опыта в ИТ",
+    "androidCount": "Android-приложений",
+    "botsCount": "Telegram-бота",
+    "sitesCount": "Сайта",
+    "aboutServices": "Что могу разработать",
+    "aboutApps": "Мобильные приложения",
+    "aboutAppsDesc": "Приложения с каталогом, профилем, избранным, уведомлениями или настройками. Для Android, iOS или обеих платформ.",
+    "aboutGames": "Мобильные игры",
+    "aboutGamesDesc": "Головоломки, аркады и стратегии с уровнями, прогрессом и рекордами.",
+    "aboutWeb": "Сайты и Telegram-боты",
+    "aboutWebDesc": "Лендинги, портфолио, онлайн-меню и боты для заявок, ответов на вопросы и уведомлений.",
+    "contactTitle": "Контакты",
+    "contactDesc": "Для вопросов, идей и совместных проектов.",
+    "email": "Почта",
+    "backTop": "Наверх",
+    "galleryTitle": "Экраны проекта",
+    "galleryPending": "Загрузка, главное меню, рекорд и игровой процесс.",
+    "loadingScreen": "Загрузка",
+    "menuScreen": "Главное меню",
+    "recordScreen": "Рекорд",
+    "gameScreen": "Игровой экран",
+    "dasturxonGalleryTitle": "Онлайн-меню для ресторанов",
+    "dasturxonGalleryDesc": "Лендинг, мобильное меню и три демонстрационных стиля. Визуал из PDF проекта.",
+    "landingPage": "Главная страница",
+    "mobileMenu": "Мобильное меню",
+    "demoMenuStyles": "Chinor / KUN Coffee / Olova — демонстрационные меню",
+    "openPdf": "Посмотреть PDF",
+    "tihoGalleryTitle": "Погода в спокойном ритме",
+    "tihoGalleryDesc": "Сегодня, прогноз, свои места и настройки — в светлой и тёмной темах.",
+    "tihoScreen0": "Настройки · светлая",
+    "tihoScreen1": "Города · светлая",
+    "tihoScreen2": "Прогноз · светлая",
+    "tihoScreen3": "Сегодня · светлая",
+    "tihoScreen4": "Настройки · тёмная",
+    "tihoScreen5": "Города · тёмная",
+    "tihoScreen6": "Прогноз · тёмная",
+    "tihoScreen7": "Сегодня · тёмная",
+    "navLabel": "Навигация",
+    "closeLabel": "Закрыть",
+    "motionOn": "Выключить анимацию",
+    "motionOff": "Включить анимацию"
+  },
+  "en": {
+    "orderTitle": "Request a project",
+    "orderIntro": "Describe what you’d like to build. Fields marked with an asterisk are required.",
+    "orderType": "Project type",
+    "orderChooseType": "Choose a project type",
+    "orderWebsite": "Website",
+    "orderApp": "App",
+    "orderCategory": "Website category",
+    "orderChooseCategory": "Choose a category",
+    "orderLanding": "Landing page",
+    "orderPortfolio": "Portfolio",
+    "orderBusiness": "Business website",
+    "orderStore": "Online store",
+    "orderWebApp": "Web app",
+    "orderOther": "Other",
+    "orderPlatform": "Platform",
+    "orderUndecided": "Not decided yet",
+    "orderPages": "Number of pages",
+    "orderScreens": "Number of screens",
+    "orderDeadline": "Preferred deadline",
+    "orderBrief": "Project brief",
+    "orderBriefHint": "Describe the project goal, main features, and what you already have.",
+    "orderReferences": "Examples or a link to the brief",
+    "orderReferencesHint": "You can include links to similar projects, mockups, or documents.",
+    "orderContact": "How to reach you",
+    "orderPrepare": "Prepare request",
+    "orderDraftTitle": "Request draft",
+    "orderDraftHint": "Review the text and send it from your email app.",
+    "orderLongDraftHint": "Copy the request and paste it into your email. Long drafts may be cut off when opening your email app.",
+    "orderOpenEmail": "Open email draft",
+    "orderCopy": "Copy request",
+    "orderCopied": "Request copied.",
+    "orderCopyManual": "The text is selected. Copy it using your keyboard or device menu.",
+    "orderBriefRequired": "Add a project description.",
+    "orderSubject": "Project request",
+    "cndpixType": "Android strategy game",
+    "cndpixDesc": "A pixel-art real-time strategy game. Build a base, command units, and complete missions across desert canyons.",
+    "cndpixRewards": "Daily rewards",
+    "cndpixCampaign": "Campaign",
+    "skip": "Skip to content",
+    "name": "Jasurbek Kholmatov",
+    "navWork": "Work",
+    "navAbout": "About",
+    "navContact": "Contact",
+    "languageLabel": "Language",
+    "heroTitle": "Mobile apps,",
+    "heroHighlight": "web and AI.",
+    "heroDesc": "From early ideas to working interfaces. A collection of personal projects and experiments in development.",
+    "viewWork": "Explore my work",
+    "asciiLabel": "ASCII logo",
+    "workHeading": "Selected projects",
+    "mobileGame": "Mobile game",
+    "vexoDesc": "A neon world, a bright character, and movement. A mobile game with a visual character of its own.",
+    "viewScreens": "Explore the screens",
+    "restaurantMenu": "Online menu",
+    "dasturxanDesc": "Online menus for restaurants in Uzbekistan. Dishes, photos, and prices — through a single QR code, right on the guest’s phone.",
+    "openWebsite": "Visit website",
+    "interfaceDemo": "Interface demo",
+    "quantumDesc": "A concept for a digital workspace. An office as an interface: work areas, a break room, and attention to detail.",
+    "openDemo": "Open the demo",
+    "tihoType": "iOS app",
+    "tihoDesc": "Weather at a calmer pace. Hourly and weekly forecasts, favourite cities, and gentle light and dark themes in an iOS app.",
+    "aboutLead": "I build Android and iOS apps, mobile games, websites, and Telegram bots.",
+    "aboutApproach": "I take projects from early sketches through development and testing on a device.",
+    "yearsExperience": "Years in IT",
+    "androidCount": "Android applications",
+    "botsCount": "Telegram bots",
+    "sitesCount": "Websites",
+    "aboutServices": "What I can build",
+    "aboutApps": "Mobile apps",
+    "aboutAppsDesc": "Apps with catalogs, profiles, favorites, notifications, or settings. For Android, iOS, or both.",
+    "aboutGames": "Mobile games",
+    "aboutGamesDesc": "Puzzle, arcade, and strategy games with levels, progression, and high scores.",
+    "aboutWeb": "Websites and Telegram bots",
+    "aboutWebDesc": "Landing pages, portfolios, online menus, and bots for handling requests, answering questions, and sending notifications.",
+    "contactTitle": "Contacts",
+    "contactDesc": "For questions, ideas, and projects together.",
+    "email": "Email",
+    "backTop": "Back to top",
+    "galleryTitle": "Project screens",
+    "galleryPending": "Loading, main menu, high score, and gameplay.",
+    "loadingScreen": "Loading",
+    "menuScreen": "Main menu",
+    "recordScreen": "High score",
+    "gameScreen": "Gameplay",
+    "dasturxonGalleryTitle": "Online menus for restaurants",
+    "dasturxonGalleryDesc": "Landing page, mobile menu, and three demo styles. Visuals from the project PDF.",
+    "landingPage": "Landing page",
+    "mobileMenu": "Mobile menu",
+    "demoMenuStyles": "Chinor / KUN Coffee / Olova — demo menus",
+    "openPdf": "View PDF",
+    "tihoGalleryTitle": "Weather at a calmer pace",
+    "tihoGalleryDesc": "Today, forecasts, saved cities, and settings — in light and dark themes.",
+    "tihoScreen0": "Settings · light",
+    "tihoScreen1": "Cities · light",
+    "tihoScreen2": "Forecast · light",
+    "tihoScreen3": "Today · light",
+    "tihoScreen4": "Settings · dark",
+    "tihoScreen5": "Cities · dark",
+    "tihoScreen6": "Forecast · dark",
+    "tihoScreen7": "Today · dark",
+    "navLabel": "Navigation",
+    "closeLabel": "Close",
+    "motionOn": "Turn animations off",
+    "motionOff": "Turn animations on"
+  },
+  "uz": {
+    "orderTitle": "Mahsulot buyurtma qilish",
+    "orderIntro": "Qanday loyiha kerakligini yozing. Yulduzcha bilan belgilangan maydonlar majburiy.",
+    "orderType": "Loyiha turi",
+    "orderChooseType": "Loyiha turini tanlang",
+    "orderWebsite": "Veb-sayt",
+    "orderApp": "Ilova",
+    "orderCategory": "Sayt toifasi",
+    "orderChooseCategory": "Toifani tanlang",
+    "orderLanding": "Lending",
+    "orderPortfolio": "Portfolio",
+    "orderBusiness": "Kompaniya sayti",
+    "orderStore": "Onlayn do‘kon",
+    "orderWebApp": "Veb-xizmat",
+    "orderOther": "Boshqa",
+    "orderPlatform": "Platforma",
+    "orderUndecided": "Hali aniqlanmagan",
+    "orderPages": "Sahifalar soni",
+    "orderScreens": "Ekranlar soni",
+    "orderDeadline": "Kerakli muddat",
+    "orderBrief": "Texnik topshiriq",
+    "orderBriefHint": "Loyiha maqsadi, asosiy funksiyalari va nimalar tayyorligini yozing.",
+    "orderReferences": "Misollar yoki topshiriqqa havola",
+    "orderReferencesHint": "O‘xshash loyihalar, maketlar yoki hujjatlarga havolalarni qo‘shish mumkin.",
+    "orderContact": "Siz bilan qanday bog‘lanish mumkin",
+    "orderPrepare": "So‘rovni tayyorlash",
+    "orderDraftTitle": "So‘rov qoralamasi",
+    "orderDraftHint": "Matnni tekshiring va uni pochta ilovangizdan yuboring.",
+    "orderLongDraftHint": "So‘rov matnini nusxalab, xatga joylang. Pochta ilovasi ochilganda uzun matn qisqarishi mumkin.",
+    "orderOpenEmail": "Xat qoralamasini ochish",
+    "orderCopy": "So‘rovni nusxalash",
+    "orderCopied": "So‘rov matni nusxalandi.",
+    "orderCopyManual": "Matn belgilandi. Uni klaviatura yoki qurilma menyusi orqali nusxalang.",
+    "orderBriefRequired": "Loyiha tavsifini yozing.",
+    "orderSubject": "Loyiha bo‘yicha so‘rov",
+    "cndpixType": "Android uchun strategiya",
+    "cndpixDesc": "Piksel uslubidagi real vaqt strategiyasi. Baza qur, bo‘linmalarni boshqar va cho‘l kanyonlarida topshiriqlarni bajar.",
+    "cndpixRewards": "Kunlik mukofotlar",
+    "cndpixCampaign": "Kampaniya",
+    "skip": "Asosiy mazmunga o‘tish",
+    "name": "Xolmatov Jasurbek",
+    "navWork": "Loyihalar",
+    "navAbout": "Men haqimda",
+    "navContact": "Bog‘lanish",
+    "languageLabel": "Til",
+    "heroTitle": "Mobil ilovalar,",
+    "heroHighlight": "veb va sun’iy intellekt.",
+    "heroDesc": "Ilk g‘oyadan ishlaydigan interfeysgacha. Shaxsiy loyihalar va dasturlash bo‘yicha tajribalar.",
+    "viewWork": "Loyihalarni ko‘rish",
+    "asciiLabel": "ASCII logotipi",
+    "workHeading": "Tanlangan loyihalar",
+    "mobileGame": "Mobil o‘yin",
+    "vexoDesc": "Neon olam, yorqin qahramon va harakat. O‘ziga xos vizual uslubga ega mobil o‘yin.",
+    "viewScreens": "Ekranlarni ko‘rish",
+    "restaurantMenu": "Onlayn menyu",
+    "dasturxanDesc": "O‘zbekiston restoranlari uchun onlayn menyu. Taomlar, suratlar va narxlar — bitta QR-kod orqali, mehmon telefonida.",
+    "openWebsite": "Saytni ochish",
+    "interfaceDemo": "Interfeys namoyishi",
+    "quantumDesc": "Raqamli ish muhiti konsepsiyasi. Ofis — interfeys sifatida: ish joylari, dam olish xonasi va detallarga e’tibor.",
+    "openDemo": "Demoni ochish",
+    "tihoType": "iOS ilovasi",
+    "tihoDesc": "Sokin ritmdagi ob-havo. Yaqin soatlar va hafta uchun prognoz, sevimli shaharlar hamda yorug‘ va qorong‘i mavzular — iOS ilovasida.",
+    "aboutLead": "Android va iOS uchun mobil ilovalar, o‘yinlar, veb-saytlar va Telegram botlar yarataman.",
+    "aboutApproach": "Loyihani ilk eskizlardan boshlab, ishlab chiqish va qurilmada sinashgacha olib boraman.",
+    "yearsExperience": "Yil IT tajribasi",
+    "androidCount": "Android ilovalari",
+    "botsCount": "Telegram bot",
+    "sitesCount": "Sayt",
+    "aboutServices": "Nimalarni yaratib bera olaman",
+    "aboutApps": "Mobil ilovalar",
+    "aboutAppsDesc": "Katalog, profil, sevimlilar, bildirishnomalar yoki sozlamalarga ega ilovalar. Android, iOS yoki ikkala platforma uchun.",
+    "aboutGames": "Mobil o‘yinlar",
+    "aboutGamesDesc": "Darajalar, yutuqlar va rekordlarga ega boshqotirmalar, arkadalar va strategiyalar.",
+    "aboutWeb": "Veb-saytlar va Telegram botlar",
+    "aboutWebDesc": "Lendinglar, portfoliolar, onlayn menyular hamda so‘rovlarni qabul qiladigan, savollarga javob beradigan va bildirishnoma yuboradigan botlar.",
+    "contactTitle": "Bog‘lanish",
+    "contactDesc": "Savollar, g‘oyalar va birgalikdagi loyihalar uchun.",
+    "email": "Elektron pochta",
+    "backTop": "Yuqoriga",
+    "galleryTitle": "Loyiha ekranlari",
+    "galleryPending": "Yuklanish, asosiy menyu, rekord va o‘yin jarayoni.",
+    "loadingScreen": "Yuklanish",
+    "menuScreen": "Asosiy menyu",
+    "recordScreen": "Rekord",
+    "gameScreen": "O‘yin jarayoni",
+    "dasturxonGalleryTitle": "Restoranlar uchun onlayn menyu",
+    "dasturxonGalleryDesc": "Bosh sahifa, mobil menyu va uchta namoyish uslubi. Loyiha PDF hujjatidan olingan tasvirlar.",
+    "landingPage": "Bosh sahifa",
+    "mobileMenu": "Mobil menyu",
+    "demoMenuStyles": "Chinor / KUN Coffee / Olova — namoyish menyulari",
+    "openPdf": "PDF hujjatni ko‘rish",
+    "tihoGalleryTitle": "Sokin ritmdagi ob-havo",
+    "tihoGalleryDesc": "Bugun, prognoz, saqlangan shaharlar va sozlamalar — yorug‘ va qorong‘i mavzularda.",
+    "tihoScreen0": "Sozlamalar · yorug‘",
+    "tihoScreen1": "Shaharlar · yorug‘",
+    "tihoScreen2": "Prognoz · yorug‘",
+    "tihoScreen3": "Bugun · yorug‘",
+    "tihoScreen4": "Sozlamalar · qorong‘i",
+    "tihoScreen5": "Shaharlar · qorong‘i",
+    "tihoScreen6": "Prognoz · qorong‘i",
+    "tihoScreen7": "Bugun · qorong‘i",
+    "navLabel": "Navigatsiya",
+    "closeLabel": "Yopish",
+    "motionOn": "Animatsiyani o‘chirish",
+    "motionOff": "Animatsiyani yoqish"
+  }
 };
 
-Object.assign(translations.ru,{restaurantMenu:'Онлайн-меню',dasturxanDesc:'Онлайн-меню для ресторанов Узбекистана. Блюда, фотографии и цены — по одному QR-коду, прямо в телефоне гостя.',openWebsite:'Открыть сайт',dasturxonGalleryTitle:'Онлайн-меню для ресторанов',dasturxonGalleryDesc:'Лендинг, мобильное меню и три демонстрационных стиля. Визуал из PDF проекта.',landingPage:'Главная страница',mobileMenu:'Мобильное меню',demoMenuStyles:'Chinor / KUN Coffee / Olova — демонстрационные меню',openPdf:'Посмотреть PDF'});
-Object.assign(translations.en,{restaurantMenu:'Online menu',dasturxanDesc:'Online menus for restaurants in Uzbekistan. Dishes, photos, and prices — through a single QR code, right on the guest’s phone.',openWebsite:'Visit website',dasturxonGalleryTitle:'Online menus for restaurants',dasturxonGalleryDesc:'Landing page, mobile menu, and three demo styles. Visuals from the project PDF.',landingPage:'Landing page',mobileMenu:'Mobile menu',demoMenuStyles:'Chinor / KUN Coffee / Olova — demo menus',openPdf:'View PDF'});
-Object.assign(translations.uz,{restaurantMenu:'Onlayn menyu',dasturxanDesc:'O‘zbekiston restoranlari uchun onlayn menyu. Taomlar, suratlar va narxlar — bitta QR-kod orqali, mehmon telefonida.',openWebsite:'Saytni ochish',dasturxonGalleryTitle:'Restoranlar uchun onlayn menyu',dasturxonGalleryDesc:'Bosh sahifa, mobil menyu va uchta namoyish uslubi. Loyiha PDF hujjatidan olingan tasvirlar.',landingPage:'Bosh sahifa',mobileMenu:'Mobil menyu',demoMenuStyles:'Chinor / KUN Coffee / Olova — namoyish menyulari',openPdf:'PDF hujjatni ko‘rish'});
+const root = document.documentElement;
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const motionButton = document.querySelector('#motion-toggle');
+const languageButtons = document.querySelectorAll('[data-lang]');
+let language = root.lang;
+let motionPreference;
 
-Object.assign(translations.ru,{heroLabel:'МОБИЛЬНАЯ РАЗРАБОТКА И НЕ ТОЛЬКО',heroLine1:'Приложения.',heroLine2:'Сайты.',heroLine3:'Искусственный интеллект.',heroDesc:'Личные проекты в мобильной разработке, вебе и ИИ. От первых идей до работающего интерфейса.',scroll:'ДАЛЬШЕ — ПРОЕКТЫ',workEyebrow:'ИЗБРАННЫЕ ПРОЕКТЫ',workTitle:'Несколько вещей,\nнад которыми работал.',mobileGame:'МОБИЛЬНАЯ ИГРА',vexoKicker:'ПОЙМАЙ СВОЙ РИТМ',realProject:'ЛИЧНЫЙ ПРОЕКТ',restaurantMenu:'ОНЛАЙН-МЕНЮ',dasturxonKicker:'МЕНЮ ВСЕГДА ПОД РУКОЙ',websiteProject:'ВЕБ-ПРОЕКТ',interfaceDemo:'ДЕМО ИНТЕРФЕЙСА',staticDemo:'ДЕМОНСТРАЦИЯ ИНТЕРФЕЙСА',conceptProject:'КОНЦЕПЦИЯ',aboutEyebrow:'НЕМНОГО КОНТЕКСТА',experiments:'Эксперименты',contactEyebrow:'НА СВЯЗИ',contactDesc:'Для вопросов, новых идей\nи интересных проектов.',motionOn:'Выключить анимацию',motionOff:'Включить анимацию'});
-Object.assign(translations.en,{heroLabel:'MOBILE DEVELOPMENT AND BEYOND',heroLine1:'Applications.',heroLine2:'Websites.',heroLine3:'Artificial intelligence.',heroDesc:'Personal projects in mobile development, the web, and AI. From first ideas to working interfaces.',scroll:'SCROLL FOR THE WORK',workEyebrow:'SELECTED WORK',workTitle:'A few things\nI’ve been working on.',mobileGame:'MOBILE GAME',vexoKicker:'FIND YOUR RHYTHM',realProject:'PERSONAL PROJECT',restaurantMenu:'ONLINE MENU',dasturxonKicker:'THE MENU, ALWAYS AT HAND',websiteProject:'WEB PROJECT',interfaceDemo:'INTERFACE DEMO',staticDemo:'INTERFACE DEMONSTRATION',conceptProject:'CONCEPT',aboutEyebrow:'A LITTLE CONTEXT',experiments:'Experiments',contactEyebrow:'GET IN TOUCH',contactDesc:'For questions, new ideas,\nand interesting projects.',motionOn:'Turn animations off',motionOff:'Turn animations on'});
-Object.assign(translations.uz,{heroLabel:'MOBIL DASTURLASH VA BOSHQA ISHLAR',heroLine1:'Ilovalar.',heroLine2:'Saytlar.',heroLine3:'Sun’iy intellekt.',heroDesc:'Mobil dasturlash, veb va sun’iy intellektga oid shaxsiy loyihalar. Ilk g‘oyadan ishlaydigan interfeysgacha.',scroll:'KEYINGISI — LOYIHALAR',workEyebrow:'TANLANGAN LOYIHALAR',workTitle:'Ustida ishlagan\nbir nechta loyiham.',mobileGame:'MOBIL O‘YIN',vexoKicker:'O‘Z RITMINGNI TOP',realProject:'SHAXSIY LOYIHA',restaurantMenu:'ONLAYN MENYU',dasturxonKicker:'MENYU DOIM YONINGIZDA',websiteProject:'VEB-LOYIHA',interfaceDemo:'INTERFEYS NAMOYISHI',staticDemo:'INTERFEYS NAMOYISHI',conceptProject:'KONSEPSIYA',aboutEyebrow:'QISQACHA MA’LUMOT',experiments:'Tajribalar',contactEyebrow:'BOG‘LANISH',contactDesc:'Savollar, yangi g‘oyalar\nva qiziqarli loyihalar uchun.',motionOn:'Animatsiyani o‘chirish',motionOff:'Animatsiyani yoqish'});
+try {
+  const savedLanguage = localStorage.getItem('portfolio-language');
+  if (Object.hasOwn(translations, savedLanguage)) language = savedLanguage;
+  motionPreference = localStorage.getItem('portfolio-motion');
+} catch {}
 
-// Biography and interests supplied by the portfolio owner.
-Object.assign(translations.ru,{"intro": "ИЗ УЗБЕКИСТАНА · РАБОТАЮ В ИТ", "aboutTitle": "Интерес.\nОпыт.\nПрактика.", "aboutLead": "С малых лет интересуюсь информационными технологиями. Сегодня работаю в ИТ-компании и развиваю собственные проекты.", "aboutDesc": "Работал над более чем 50 Android-приложениями, создал 3 Telegram-бота и 2 сайта. Мне нравится превращать идеи в работающие продукты — от логики и интерфейса до проверки на реальном устройстве.", "aboutOutro": "Здесь собираю проекты, эксперименты и результаты своей работы.", "experienceLabel": "ОПЫТ В ЦИФРАХ", "androidCount": "Android-приложений", "botsCount": "Telegram-бота", "sitesCount": "Сайта", "interestsTitle": "За пределами кода", "interestsLabel": "ИНТЕРЕСЫ", "interestsDesc": "Мне интересно, как устроены технологии, общество и экономика: как решения прошлого влияют на настоящее и какие возможности открывают новые инструменты.", "interestPolitics": "Политика", "interestEconomics": "Денежная экономика", "interestHistory": "История", "interestIT": "Информационные технологии", "interestRobotics": "Робототехника", "interestAI": "Искусственный интеллект", "workApproach": "ПОДХОД К РАБОТЕ"});
-Object.assign(translations.en,{"intro": "FROM UZBEKISTAN · WORKING IN IT", "aboutTitle": "Curiosity.\nExperience.\nPractice.", "aboutLead": "I have been interested in information technology since childhood. Today, I work at an IT company and develop my own projects.", "aboutDesc": "I have worked on more than 50 Android applications and built 3 Telegram bots and 2 websites. I enjoy turning ideas into working products — from logic and interfaces to testing on a real device.", "aboutOutro": "This is where I collect my projects, experiments, and work.", "experienceLabel": "EXPERIENCE IN NUMBERS", "androidCount": "Android applications", "botsCount": "Telegram bots", "sitesCount": "Websites", "interestsTitle": "Beyond the code", "interestsLabel": "INTERESTS", "interestsDesc": "I am curious about technology, society, and economics: how decisions from the past shape the present, and what new tools make possible.", "interestPolitics": "Politics", "interestEconomics": "Monetary economics", "interestHistory": "History", "interestIT": "Information technology", "interestRobotics": "Robotics", "interestAI": "Artificial intelligence", "workApproach": "HOW I WORK"});
-Object.assign(translations.uz,{"intro": "O‘ZBEKISTONDAN · IT SOHASIDA ISHLAYMAN", "aboutTitle": "Qiziqish.\nTajriba.\nAmaliyot.", "aboutLead": "Bolaligimdan axborot texnologiyalariga qiziqaman. Hozir IT kompaniyada ishlayman va shaxsiy loyihalarimni rivojlantiraman.", "aboutDesc": "50 dan ortiq Android ilovasi ustida ishlaganman, 3 ta Telegram bot va 2 ta sayt yaratganman. G‘oyalarni ishlaydigan mahsulotga aylantirishni yoqtiraman — mantiq va interfeysdan tortib, haqiqiy qurilmada sinashgacha.", "aboutOutro": "Bu yerda loyihalarim, tajribalarim va ish natijalarimni jamlayman.", "experienceLabel": "TAJRIBA RAQAMLARDA", "androidCount": "Android ilovalari", "botsCount": "Telegram bot", "sitesCount": "Sayt", "interestsTitle": "Koddan tashqari", "interestsLabel": "QIZIQISHLAR", "interestsDesc": "Texnologiyalar, jamiyat va iqtisodiyot qanday ishlashiga qiziqaman: o‘tmishdagi qarorlar bugunga qanday ta’sir qilishi va yangi vositalar qanday imkoniyatlar ochishi meni qiziqtiradi.", "interestPolitics": "Siyosat", "interestEconomics": "Pul iqtisodiyoti", "interestHistory": "Tarix", "interestIT": "Axborot texnologiyalari", "interestRobotics": "Robototexnika", "interestAI": "Sun’iy intellekt", "workApproach": "ISHGA YONDASHUV"});
-
-
-Object.assign(translations.ru,{"yearsExperience": "Года опыта в ИТ", "contactTitle": "Контакты", "contactDesc": "Для вопросов, идей и совместных проектов.", "contactSoon": "Скоро"});
-Object.assign(translations.en,{"yearsExperience": "Years in IT", "contactTitle": "Contacts", "contactDesc": "For questions, ideas, and projects together.", "contactSoon": "Soon"});
-Object.assign(translations.uz,{"yearsExperience": "Yil IT tajribasi", "contactTitle": "Bog‘lanish", "contactDesc": "Savollar, g‘oyalar va birgalikdagi loyihalar uchun.", "contactSoon": "Tez orada"});
-
-Object.assign(translations.ru,{"tihoType": "ПРИЛОЖЕНИЕ ДЛЯ iOS", "tihoKicker": "ПОГОДА БЕЗ СПЕШКИ", "tihoDesc": "Погода в спокойном ритме. Прогноз на ближайшие часы и неделю, любимые города и мягкие светлая и тёмная темы — в приложении для iOS.", "tihoNote": "ПОГОДА / ПРОГНОЗ / СВОИ МЕСТА", "tihoGalleryTitle": "Погода в спокойном ритме", "tihoGalleryDesc": "Сегодня, прогноз, свои места и настройки — в светлой и тёмной темах.", "tihoScreen0": "Настройки · светлая", "tihoScreen1": "Города · светлая", "tihoScreen2": "Прогноз · светлая", "tihoScreen3": "Сегодня · светлая", "tihoScreen4": "Настройки · тёмная", "tihoScreen5": "Города · тёмная", "tihoScreen6": "Прогноз · тёмная", "tihoScreen7": "Сегодня · тёмная"});
-Object.assign(translations.en,{"tihoType": "iOS APPLICATION", "tihoKicker": "WEATHER AT YOUR OWN PACE", "tihoDesc": "Weather at a calmer pace. Hourly and weekly forecasts, favourite cities, and gentle light and dark themes in an iOS app.", "tihoNote": "WEATHER / FORECAST / YOUR PLACES", "tihoGalleryTitle": "Weather at a calmer pace", "tihoGalleryDesc": "Today, forecasts, saved cities, and settings — in light and dark themes.", "tihoScreen0": "Settings · light", "tihoScreen1": "Cities · light", "tihoScreen2": "Forecast · light", "tihoScreen3": "Today · light", "tihoScreen4": "Settings · dark", "tihoScreen5": "Cities · dark", "tihoScreen6": "Forecast · dark", "tihoScreen7": "Today · dark"});
-Object.assign(translations.uz,{"tihoType": "iOS ILOVASI", "tihoKicker": "SHOSHILMASDAN OB-HAVO", "tihoDesc": "Sokin ritmdagi ob-havo. Yaqin soatlar va hafta uchun prognoz, sevimli shaharlar hamda yorug‘ va qorong‘i mavzular — iOS ilovasida.", "tihoNote": "OB-HAVO / PROGNOZ / SHAHARLAR", "tihoGalleryTitle": "Sokin ritmdagi ob-havo", "tihoGalleryDesc": "Bugun, prognoz, saqlangan shaharlar va sozlamalar — yorug‘ va qorong‘i mavzularda.", "tihoScreen0": "Sozlamalar · yorug‘", "tihoScreen1": "Shaharlar · yorug‘", "tihoScreen2": "Prognoz · yorug‘", "tihoScreen3": "Bugun · yorug‘", "tihoScreen4": "Sozlamalar · qorong‘i", "tihoScreen5": "Shaharlar · qorong‘i", "tihoScreen6": "Prognoz · qorong‘i", "tihoScreen7": "Bugun · qorong‘i"});
-
-const $=selector=>document.querySelector(selector);
-const root=document.documentElement;
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const desktopStack=matchMedia('(min-width: 1051px) and (min-height: 700px)');
-let language='ru',motionPreference=null,scrollFrame=0,keyboardNavigation=false;
-const listeners=new AbortController(),eventOptions={signal:listeners.signal};
-try{const saved=localStorage.getItem('portfolio-language');if(translations[saved])language=saved;const savedMotion=localStorage.getItem('portfolio-motion');if(savedMotion==='off'||savedMotion==='on')motionPreference=savedMotion;}catch{}
-function motionEnabled(){return !reduced.matches&&motionPreference!=='off'}
-function updateMotionLabel(){const button=$('#motion-toggle'),enabled=motionEnabled();button.setAttribute('aria-pressed',String(enabled));button.setAttribute('aria-label',translations[language][enabled?'motionOn':'motionOff']);button.title=button.getAttribute('aria-label');button.querySelector('span').textContent=enabled?'Ⅱ':'▷';}
-function setLanguage(lang){if(!translations[lang])return;language=lang;root.lang=lang;document.querySelectorAll('[data-i]').forEach(element=>{const text=translations[lang][element.dataset.i];if(typeof text!=='string')return;const nodes=[];text.split('\n').forEach((line,i)=>{if(i)nodes.push(document.createElement('br'));nodes.push(document.createTextNode(line))});element.replaceChildren(...nodes)});document.querySelectorAll('[data-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));document.title=translations[lang].name+' — Portfolio';$('meta[name="description"]').content=translations[lang].heroDesc;$('nav').setAttribute('aria-label',lang==='ru'?'Навигация':lang==='uz'?'Navigatsiya':'Navigation');document.querySelectorAll('.close-gallery').forEach(button=>button.setAttribute('aria-label',lang==='ru'?'Закрыть':lang==='uz'?'Yopish':'Close'));updateMotionLabel();try{localStorage.setItem('portfolio-language',lang)}catch{}requestUpdate();}
-document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.lang),eventOptions));
-function setMotion(){root.dataset.motion=motionEnabled()?'full':'reduced';document.querySelectorAll('.project-surface').forEach(el=>{el.style.removeProperty('--stack-scale');el.style.removeProperty('--stack-dim')});updateMotionLabel();requestUpdate();}
-$('#motion-toggle').addEventListener('click',()=>{if(reduced.matches){motionPreference='off'}else motionPreference=motionEnabled()?'off':'on';try{localStorage.setItem('portfolio-motion',motionPreference)}catch{}setMotion()},eventOptions);
-reduced.addEventListener('change',setMotion,eventOptions);desktopStack.addEventListener('change',setMotion,eventOptions);
-$('#year').textContent=new Date().getFullYear();
-// Populate only confirmed contacts.
-// Add confirmed contact details here when supplied by the owner.
-const contacts={whatsapp:'https://wa.me/79600110131',telegram:'https://t.me/khv31',github:'https://github.com/kholmatov-zh',email:'holmatov_j@outlook.com'};
-for(const [type,value] of Object.entries(contacts)){
- const link=$('#'+type+'-link');
- if(!link||!value)continue;
- link.href=type==='email'?'mailto:'+value:value;
- link.removeAttribute('aria-disabled');
- if(type!=='email'){link.target='_blank';link.rel='noopener';}
- const status=link.querySelector('.channel-status');
- status.removeAttribute('data-i');if(type==='github'){status.setAttribute('aria-hidden','true');status.textContent='↗';}else{status.removeAttribute('aria-hidden');status.textContent=type==='email'?value:type==='whatsapp'?'+7 960 011-01-31':'@khv31';}
+function updateMotion() {
+  const enabled = !reducedMotion.matches && motionPreference !== 'off';
+  const label = translations[language][enabled ? 'motionOn' : 'motionOff'];
+  root.dataset.motion = enabled ? 'full' : 'reduced';
+  motionButton.disabled = reducedMotion.matches;
+  motionButton.setAttribute('aria-pressed', String(enabled));
+  motionButton.setAttribute('aria-label', label);
+  motionButton.title = label;
+  motionButton.querySelector('span').textContent = enabled ? 'Ⅱ' : '▷';
 }
-for(const [dialogId,openId,closeId] of [['gallery','open-vexo','close-gallery'],['dasturxon-gallery','open-dasturxon','close-dasturxon'],['tiho-gallery','open-tiho','close-tiho']]){const dialog=$('#'+dialogId),opener=$('#'+openId);let previousOverflow='';opener.addEventListener('click',()=>{previousOverflow=document.body.style.overflow;dialog.showModal();document.body.style.overflow='hidden'},eventOptions);$('#'+closeId).addEventListener('click',()=>dialog.close(),eventOptions);dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close()},eventOptions);dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;opener.focus({preventScroll:true})},eventOptions);}
-const cards=[...document.querySelectorAll('.project-card')],surfaces=cards.map(card=>card.querySelector('.project-surface')),sections=[...document.querySelectorAll('main>section[id]')];
-// Separate decorative borders leave existing cursor lighting and content untouched.
-document.querySelectorAll('.section-frame, .project-surface, .experience-panel, .bio-panel, .interests-panel, .interest-list li, .contact-channel').forEach((panel,index)=>{
- panel.classList.add('neon-panel');
- const border=document.createElement('span');
- border.className='neon-outline';border.setAttribute('aria-hidden','true');
- border.style.setProperty('--neon-offset',`${index*47}deg`);
- panel.append(border);
-});
-function renderScroll(){scrollFrame=0;const max=root.scrollHeight-innerHeight,ratio=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
- // Batch geometry reads before style writes.
- const tops=cards.map(card=>card.getBoundingClientRect().top),sectionTops=sections.map(section=>section.getBoundingClientRect().top),canStack=motionEnabled()&&desktopStack.matches;
- $('.scroll-progress').style.transform='scaleX('+ratio+')';
 
- surfaces.forEach((surface,i)=>{const next=tops[i+1];const progress=canStack&&next!==undefined?Math.min(1,Math.max(0,(innerHeight-next)/(innerHeight-120))):0;surface.style.setProperty('--stack-scale',String(1-progress*.035));surface.style.setProperty('--stack-dim',String(progress*.24))});
- let current='home';sections.forEach((section,i)=>{if(sectionTops[i]<innerHeight*.45)current=section.id});document.querySelectorAll('.site-header nav a').forEach(link=>{if(link.getAttribute('href')==='#'+current)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')});}
-function requestUpdate(){if(!scrollFrame&&!document.hidden)scrollFrame=requestAnimationFrame(renderScroll)}
-addEventListener('scroll',requestUpdate,{passive:true,signal:listeners.signal});addEventListener('resize',requestUpdate,{passive:true,signal:listeners.signal});document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(scrollFrame);scrollFrame=0}else requestUpdate()},eventOptions);
-addEventListener('keydown',event=>{if(event.key==='Tab')keyboardNavigation=true},eventOptions);addEventListener('pointerdown',()=>{keyboardNavigation=false},{passive:true,signal:listeners.signal});document.addEventListener('focusin',event=>{if(!keyboardNavigation||!motionEnabled()||!desktopStack.matches)return;const card=event.target.closest('.project-card');if(!card)return;const stack=$('.project-stack'),index=cards.indexOf(card),gap=parseFloat(getComputedStyle(stack).rowGap)||0,top=stack.getBoundingClientRect().top+scrollY+cards.slice(0,index).reduce((sum,item)=>sum+item.offsetHeight+gap,0)-108;scrollTo({top,behavior:'instant'})},eventOptions);
-addEventListener('pagehide',event=>{if(!event.persisted){listeners.abort();cancelAnimationFrame(scrollFrame)}else{cancelAnimationFrame(scrollFrame);scrollFrame=0}},eventOptions);addEventListener('pageshow',requestUpdate,eventOptions);
-
-
-setLanguage(language);setMotion();
-
-// Cursor lighting is local to the hovered panel and needs no continuous loop.
-const hoverPointer=matchMedia('(hover: hover) and (pointer: fine)');
-const heroPanel=document.querySelector('.hero.section-frame');
-if(heroPanel){
- let heroPointerFrame=0,heroPointerX=0,heroPointerY=0;
- heroPanel.addEventListener('pointermove',event=>{
-  if(!motionEnabled()||!hoverPointer.matches||event.pointerType!=='mouse')return;
-  const rect=heroPanel.getBoundingClientRect();
-  heroPointerX=event.clientX-rect.left;heroPointerY=event.clientY-rect.top;
-  if(!heroPointerFrame)heroPointerFrame=requestAnimationFrame(()=>{
-   heroPointerFrame=0;
-   heroPanel.style.setProperty('--hero-pointer-x',`${heroPointerX}px`);
-   heroPanel.style.setProperty('--hero-pointer-y',`${heroPointerY}px`);
+function setLanguage(nextLanguage) {
+  language = nextLanguage;
+  const copy = translations[language];
+  root.lang = language;
+  document.querySelectorAll('[data-i]').forEach(element => {
+    element.textContent = copy[element.dataset.i];
   });
- },{passive:true,signal:listeners.signal});
- heroPanel.addEventListener('pointerleave',()=>{
-  cancelAnimationFrame(heroPointerFrame);heroPointerFrame=0;
- },{passive:true,signal:listeners.signal});
- addEventListener('pagehide',()=>{cancelAnimationFrame(heroPointerFrame);heroPointerFrame=0},eventOptions);
+  document.querySelectorAll('[data-label]').forEach(element => {
+    element.setAttribute('aria-label', copy[element.dataset.label]);
+  });
+  document.querySelector('nav').setAttribute('aria-label', copy.navLabel);
+  document.querySelectorAll('.close-gallery').forEach(button => button.setAttribute('aria-label', copy.closeLabel));
+  languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
+  document.title = `${copy.name} — Portfolio`;
+  document.querySelector('meta[name="description"]').content = copy.heroDesc;
+  updateMotion();
 }
-document.querySelectorAll('.experience-panel, .bio-panel, .interests-panel, .interest-list li, .contact-channel').forEach(panel=>{
- panel.classList.add('hover-panel');
- panel.addEventListener('pointermove',event=>{
-  if(!motionEnabled()||!hoverPointer.matches||event.pointerType!=='mouse')return;
-  const rect=panel.getBoundingClientRect();
-  panel.style.setProperty('--pointer-x',`${event.clientX-rect.left}px`);
-  panel.style.setProperty('--pointer-y',`${event.clientY-rect.top}px`);
- },{passive:true,signal:listeners.signal});
- panel.addEventListener('pointerleave',()=>{
-  panel.style.removeProperty('--pointer-x');panel.style.removeProperty('--pointer-y');
- },{passive:true,signal:listeners.signal});
+
+languageButtons.forEach(button => button.addEventListener('click', () => {
+  setLanguage(button.dataset.lang);
+  try { localStorage.setItem('portfolio-language', language); } catch {}
+}));
+
+motionButton.addEventListener('click', () => {
+  motionPreference = root.dataset.motion === 'full' ? 'off' : 'on';
+  try { localStorage.setItem('portfolio-motion', motionPreference); } catch {}
+  updateMotion();
+});
+reducedMotion.addEventListener('change', updateMotion);
+setLanguage(language);
+document.querySelector('#year').textContent = new Date().getFullYear();
+
+const dialogTriggers = [
+  ['order-dialog', 'open-order'],
+  ['cndpix-gallery', 'open-cndpix'],
+  ['gallery', 'open-vexo'],
+  ['dasturxon-gallery', 'open-dasturxon'],
+  ['tiho-gallery', 'open-tiho']
+];
+
+for (const [dialogId, openerId] of dialogTriggers) {
+  const dialog = document.getElementById(dialogId);
+  const opener = document.getElementById(openerId);
+  let previousOverflow = '';
+
+  opener.addEventListener('click', () => {
+    previousOverflow = document.body.style.overflow;
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+  });
+  dialog.querySelector('.close-gallery').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const { left, right, top, bottom } = dialog.getBoundingClientRect();
+    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    document.body.style.overflow = previousOverflow;
+    opener.focus({ preventScroll: true });
+  });
+}
+
+const orderForm = document.querySelector('#order-form');
+const orderFields = orderForm.elements;
+const orderType = orderFields.type;
+const orderSizeLabel = document.querySelector('#order-size-label');
+const orderDraft = document.querySelector('#order-draft');
+const orderText = document.querySelector('#order-draft-text');
+const orderStatus = document.querySelector('#order-status');
+const orderEmail = document.querySelector('#order-email');
+const orderRecipient = document.querySelector('#contact-email').getAttribute('href');
+
+orderType.addEventListener('change', () => {
+  const type = orderType.value;
+  orderFields.category.disabled = type !== 'website';
+  orderFields.platform.disabled = type !== 'app';
+  orderFields.size.disabled = !type;
+  document.querySelector('#order-website-field').hidden = orderFields.category.disabled;
+  document.querySelector('#order-app-field').hidden = orderFields.platform.disabled;
+  document.querySelector('#order-size-field').hidden = orderFields.size.disabled;
+  orderSizeLabel.dataset.i = type === 'app' ? 'orderScreens' : 'orderPages';
+  orderSizeLabel.textContent = translations[language][orderSizeLabel.dataset.i];
+  orderFields.size.value = '';
 });
 
-// Reveal once on entry; keep content visible without JavaScript or when motion is off.
+orderFields.brief.addEventListener('input', () => orderFields.brief.setCustomValidity(''));
+orderForm.addEventListener('input', () => {
+  orderDraft.hidden = true;
+  orderStatus.textContent = '';
+});
+
+orderForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const copy = translations[language];
+  const data = new FormData(orderForm);
+  const brief = data.get('brief').trim();
+  if (!brief) {
+    orderFields.brief.setCustomValidity(copy.orderBriefRequired);
+    orderFields.brief.reportValidity();
+    return;
+  }
+
+  const type = orderType.selectedOptions[0].textContent;
+  const projectDetails = [
+    [copy.orderType, type],
+    [copy.orderCategory, data.get('category')],
+    [copy.orderPlatform, data.get('platform')],
+    [orderSizeLabel.textContent, data.get('size')],
+    [copy.orderDeadline, data.get('deadline')],
+    [copy.orderContact, data.get('contact').trim()]
+  ].filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`);
+  const references = data.get('references').trim();
+  const sections = [projectDetails.join('\n'), `${copy.orderBrief}\n${brief}`];
+  if (references) sections.push(`${copy.orderReferences}\n${references}`);
+  orderText.value = sections.join('\n\n');
+
+  const subject = encodeURIComponent(`${copy.orderSubject} — ${type}`);
+  const email = `${orderRecipient}?subject=${subject}`;
+  const body = encodeURIComponent(orderText.value.replace(/\n/g, '\r\n'));
+  // Use a subject-only link for long briefs that mail handlers may truncate.
+  const filledEmail = `${email}&body=${body}`;
+  const canPrefill = filledEmail.length <= 1800;
+  orderEmail.href = canPrefill ? filledEmail : email;
+  document.querySelector('#order-draft-hint').textContent = copy[canPrefill ? 'orderDraftHint' : 'orderLongDraftHint'];
+  orderStatus.textContent = '';
+  orderDraft.hidden = false;
+  document.querySelector('#order-draft-title').focus();
+});
+
+document.querySelector('#order-copy').addEventListener('click', async () => {
+  const copy = translations[language];
+  try {
+    await navigator.clipboard.writeText(orderText.value);
+    orderStatus.textContent = copy.orderCopied;
+  } catch {
+    orderText.focus();
+    orderText.select();
+    orderStatus.textContent = copy.orderCopyManual;
+  }
+});
+
+const scrollProgress = document.querySelector('.scroll-progress');
+let scrollFrame = 0;
+
+function queueScrollProgress() {
+  if (scrollFrame || root.dataset.motion !== 'full') return;
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = 0;
+    const page = document.scrollingElement;
+    const distance = page.scrollHeight - page.clientHeight;
+    const fraction = distance > 0 ? Math.min(1, Math.max(0, page.scrollTop / distance)) : 0;
+    scrollProgress.style.setProperty('--scroll-fraction', fraction);
+  });
+}
+
+addEventListener('scroll', queueScrollProgress, { passive: true });
+addEventListener('resize', queueScrollProgress);
+addEventListener('pageshow', queueScrollProgress);
+if ('ResizeObserver' in window) new ResizeObserver(queueScrollProgress).observe(document.body);
+
+const pointerMedia = matchMedia('(any-hover: hover) and (any-pointer: fine)');
+let glowTarget = null;
+let glowFrame = 0;
+let pointerX = 0;
+let pointerY = 0;
+
+function clearCursorGlow() {
+  cancelAnimationFrame(glowFrame);
+  glowFrame = 0;
+  glowTarget?.classList.remove('is-pointed');
+  glowTarget = null;
+}
+
+const main = document.querySelector('main');
+main.addEventListener('pointermove', event => {
+  if (root.dataset.motion !== 'full' || !pointerMedia.matches || event.pointerType !== 'mouse') return;
+  const target = event.target.closest('.cursor-glow');
+  if (target !== glowTarget) {
+    clearCursorGlow();
+    glowTarget = target;
+  }
+  if (!target) return;
+
+  pointerX = event.clientX;
+  pointerY = event.clientY;
+  if (glowFrame) return;
+  glowFrame = requestAnimationFrame(() => {
+    glowFrame = 0;
+    const { left, top } = target.getBoundingClientRect();
+    target.style.setProperty('--glow-x', `${pointerX - left}px`);
+    target.style.setProperty('--glow-y', `${pointerY - top}px`);
+    target.classList.add('is-pointed');
+  });
+}, { passive: true });
+main.addEventListener('pointerleave', clearCursorGlow);
+pointerMedia.addEventListener('change', clearCursorGlow);
+
+new MutationObserver(() => {
+  if (root.dataset.motion === 'full') queueScrollProgress();
+  else clearCursorGlow();
+}).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
+queueScrollProgress();
+
 if ('IntersectionObserver' in window) {
- const revealTargets=document.querySelectorAll('.section-heading, .project-copy, .vexo-display, .dasturxon-display, .quantum-display, .about-summary>h2, .experience-panel, .bio-panel, .interests-heading, .interest-list li, .contact-heading, .contact-channel');
- const revealObserver=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-revealed');revealObserver.unobserve(entry.target)}});
- },{threshold:.08,rootMargin:'0px 0px -24px 0px'});
- revealTargets.forEach((element,index)=>{
-  element.classList.add('scroll-reveal');
-  element.style.setProperty('--reveal-delay',`${Math.min(index%3*65,130)}ms`);
-  revealObserver.observe(element);
- });
- document.addEventListener('focusin',event=>{
-  const target=event.target.closest('.scroll-reveal');
-  if(target){target.classList.add('is-revealed');revealObserver.unobserve(target)}
- },eventOptions);
- addEventListener('pagehide',event=>{if(!event.persisted)revealObserver.disconnect()},eventOptions);
+  const enterObserver = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      enterObserver.unobserve(target);
+      if (root.dataset.motion === 'full' && !target.matches(':focus-within')) {
+        target.classList.add('scroll-enter');
+      }
+    }
+  }, { threshold: .12 });
+
+  for (const element of document.querySelectorAll('.project-card, .about-grid, .services-grid, .contact-panel, .order-cta')) {
+    const clearEnter = () => element.classList.remove('scroll-enter');
+    element.addEventListener('animationend', clearEnter);
+    element.addEventListener('animationcancel', clearEnter);
+    enterObserver.observe(element);
+  }
+}
+
+if ('IntersectionObserver' in window) {
+  const experience = document.querySelector('.experience-grid');
+  const minimumVisible = .35;
+  const experienceObserver = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < minimumVisible) return;
+    experienceObserver.disconnect();
+    if (root.dataset.motion === 'full') countExperience(experience);
+  }, { threshold: minimumVisible });
+  experienceObserver.observe(experience);
+}
+
+function countExperience(experience) {
+  const counters = Array.from(experience.querySelectorAll('dd'), element => {
+    const finalText = element.textContent.trim();
+    const value = Number.parseInt(finalText, 10);
+    const suffix = finalText.slice(String(value).length);
+    const accessibleValue = document.createElement('span');
+    accessibleValue.className = 'stat-label';
+    accessibleValue.textContent = finalText;
+    const display = document.createElement('span');
+    display.setAttribute('aria-hidden', 'true');
+    display.textContent = `0${suffix}`;
+    element.replaceChildren(accessibleValue, display);
+    return { display, value, suffix };
+  });
+
+  const duration = 850;
+  let startedAt;
+  function update(now) {
+    startedAt ??= now;
+    const progress = root.dataset.motion === 'full' ? Math.min((now - startedAt) / duration, 1) : 1;
+    const eased = 1 - (1 - progress) ** 2;
+    for (const { display, value, suffix } of counters) {
+      const next = `${Math.round(value * eased)}${suffix}`;
+      if (display.textContent !== next) display.textContent = next;
+    }
+    if (progress < 1) requestAnimationFrame(update);
+  }
+  requestAnimationFrame(update);
 }
