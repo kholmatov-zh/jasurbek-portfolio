@@ -1,5 +1,28 @@
 const translations = {
   "ru": {
+    "mapEarth": "Земля",
+    "mapCountry": "Узбекистан",
+    "mapRegion": "Наманганская область",
+    "mapCity": "Учкурган",
+    "mapPoint": "Точка на карте",
+    "processHeading": "Как я работаю",
+    "ideaTitle": "Обсуждение идеи",
+    "ideaDetail": "Определяем аудиторию, цель и задачи, которые должна решать первая версия.",
+    "buildTitle": "Реализация интерфейса",
+    "buildDetail": "Превращаю согласованную идею в интерфейс и прорабатываю сценарии, состояния и детали.",
+    "testTitle": "Тестирование на устройствах",
+    "testDetail": "Проверяю основные сценарии, пограничные случаи и поведение продукта на разных экранах.",
+    "adminTitle": "Админ-панели",
+    "adminDetail": "Управление контентом, каталогом и заявками из одного места.",
+    "apiTitle": "API и интеграции",
+    "apiDetail": "Подключаю интерфейс к серверу, базе данных и сервисам, которые нужны продукту.",
+    "deliveryTitle": "Разработка под ключ",
+    "deliveryDetail": "От первого обсуждения и разработки до тестирования и подготовки к запуску.",
+    "techHeading": "Языки и инструменты",
+    "locationHeading": "Локация",
+    "locationName": "Учкурган, Наманганская область, Узбекистан",
+    "locationLink": "Открыть в OpenStreetMap",
+    "portfolioLabel": "Портфолио разработчика",
     "orderTitle": "Заказать продукт",
     "orderIntro": "Опишите проект, чтобы подготовить заявку на разработку. Поля со звёздочкой обязательны.",
     "orderType": "Тип проекта",
@@ -101,11 +124,32 @@ const translations = {
     "tihoScreen6": "Прогноз · тёмная",
     "tihoScreen7": "Сегодня · тёмная",
     "navLabel": "Навигация",
-    "closeLabel": "Закрыть",
-    "motionOn": "Выключить анимацию",
-    "motionOff": "Включить анимацию"
+    "closeLabel": "Закрыть"
   },
   "en": {
+    "mapEarth": "Earth",
+    "mapCountry": "Uzbekistan",
+    "mapRegion": "Namangan Region",
+    "mapCity": "Uchkurgan",
+    "mapPoint": "Location pin",
+    "processHeading": "How I work",
+    "ideaTitle": "Discuss the idea",
+    "ideaDetail": "We define the audience, the goal, and what the first version needs to do.",
+    "buildTitle": "Build the interface",
+    "buildDetail": "I turn the brief into an interface and implement the flows, states, and details people use.",
+    "testTitle": "Test on devices",
+    "testDetail": "I check core flows, edge cases, and how the product behaves on different screens.",
+    "adminTitle": "Admin panels",
+    "adminDetail": "Manage content, catalogs, and incoming requests from one place.",
+    "apiTitle": "APIs and integrations",
+    "apiDetail": "Connect the frontend to a backend, a database, or the services the product needs.",
+    "deliveryTitle": "End-to-end delivery",
+    "deliveryDetail": "Move from the first brief through development, testing, and preparation for launch.",
+    "techHeading": "Languages & tools",
+    "locationHeading": "Location",
+    "locationName": "Uchkurgan, Namangan, Uzbekistan",
+    "locationLink": "Open in OpenStreetMap",
+    "portfolioLabel": "Developer portfolio",
     "orderTitle": "Request a project",
     "orderIntro": "Describe what you’d like to build. Fields marked with an asterisk are required.",
     "orderType": "Project type",
@@ -207,11 +251,32 @@ const translations = {
     "tihoScreen6": "Forecast · dark",
     "tihoScreen7": "Today · dark",
     "navLabel": "Navigation",
-    "closeLabel": "Close",
-    "motionOn": "Turn animations off",
-    "motionOff": "Turn animations on"
+    "closeLabel": "Close"
   },
   "uz": {
+    "mapEarth": "Yer",
+    "mapCountry": "O‘zbekiston",
+    "mapRegion": "Namangan viloyati",
+    "mapCity": "Uchqo‘rg‘on",
+    "mapPoint": "Xaritadagi nuqta",
+    "processHeading": "Qanday ishlayman",
+    "ideaTitle": "G‘oyani muhokama qilish",
+    "ideaDetail": "Auditoriya, maqsad va birinchi versiya hal qiladigan vazifalarni belgilaymiz.",
+    "buildTitle": "Interfeysni ishlab chiqish",
+    "buildDetail": "Kelishilgan g‘oyani interfeysga aylantiraman, ssenariylar, holatlar va tafsilotlarni ishlab chiqaman.",
+    "testTitle": "Qurilmalarda sinash",
+    "testDetail": "Asosiy ssenariylar, chegaraviy holatlar va turli ekranlardagi ishlashni tekshiraman.",
+    "adminTitle": "Boshqaruv panellari",
+    "adminDetail": "Kontent, katalog va kelgan so‘rovlarni bir joydan boshqarish.",
+    "apiTitle": "API va integratsiyalar",
+    "apiDetail": "Interfeysni server, ma’lumotlar bazasi yoki mahsulotga kerakli xizmatlarga ulayman.",
+    "deliveryTitle": "To‘liq ishlab chiqish",
+    "deliveryDetail": "Ilk muhokamadan ishlab chiqish, sinov va ishga tushirishga tayyorgarlikkacha.",
+    "techHeading": "Tillar va vositalar",
+    "locationHeading": "Joylashuv",
+    "locationName": "Uchqo‘rg‘on, Namangan, O‘zbekiston",
+    "locationLink": "OpenStreetMap’da ochish",
+    "portfolioLabel": "Dasturchi portfoliosi",
     "orderTitle": "Mahsulot buyurtma qilish",
     "orderIntro": "Qanday loyiha kerakligini yozing. Yulduzcha bilan belgilangan maydonlar majburiy.",
     "orderType": "Loyiha turi",
@@ -313,34 +378,16 @@ const translations = {
     "tihoScreen6": "Prognoz · qorong‘i",
     "tihoScreen7": "Bugun · qorong‘i",
     "navLabel": "Navigatsiya",
-    "closeLabel": "Yopish",
-    "motionOn": "Animatsiyani o‘chirish",
-    "motionOff": "Animatsiyani yoqish"
+    "closeLabel": "Yopish"
   }
 };
 
 const root = document.documentElement;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const motionButton = document.querySelector('#motion-toggle');
 const languageButtons = document.querySelectorAll('[data-lang]');
-let language = root.lang;
-let motionPreference;
-
-try {
-  const savedLanguage = localStorage.getItem('portfolio-language');
-  if (Object.hasOwn(translations, savedLanguage)) language = savedLanguage;
-  motionPreference = localStorage.getItem('portfolio-motion');
-} catch {}
-
+let language = 'en';
 function updateMotion() {
-  const enabled = !reducedMotion.matches && motionPreference !== 'off';
-  const label = translations[language][enabled ? 'motionOn' : 'motionOff'];
-  root.dataset.motion = enabled ? 'full' : 'reduced';
-  motionButton.disabled = reducedMotion.matches;
-  motionButton.setAttribute('aria-pressed', String(enabled));
-  motionButton.setAttribute('aria-label', label);
-  motionButton.title = label;
-  motionButton.querySelector('span').textContent = enabled ? 'Ⅱ' : '▷';
+  root.dataset.motion = reducedMotion.matches ? 'reduced' : 'full';
 }
 
 function setLanguage(nextLanguage) {
@@ -358,21 +405,21 @@ function setLanguage(nextLanguage) {
   languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
   document.title = `${copy.name} — Portfolio`;
   document.querySelector('meta[name="description"]').content = copy.heroDesc;
-  updateMotion();
 }
 
 languageButtons.forEach(button => button.addEventListener('click', () => {
   setLanguage(button.dataset.lang);
-  try { localStorage.setItem('portfolio-language', language); } catch {}
 }));
 
-motionButton.addEventListener('click', () => {
-  motionPreference = root.dataset.motion === 'full' ? 'off' : 'on';
-  try { localStorage.setItem('portfolio-motion', motionPreference); } catch {}
-  updateMotion();
-});
 reducedMotion.addEventListener('change', updateMotion);
+updateMotion();
 setLanguage(language);
+if (root.dataset.motion === 'full') {
+  root.dataset.arrival = 'true';
+  document.querySelector('.hero-actions').addEventListener('animationend', () => {
+    delete root.dataset.arrival;
+  }, { once: true });
+}
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const dialogTriggers = [
@@ -503,67 +550,65 @@ addEventListener('resize', queueScrollProgress);
 addEventListener('pageshow', queueScrollProgress);
 if ('ResizeObserver' in window) new ResizeObserver(queueScrollProgress).observe(document.body);
 
-const pointerMedia = matchMedia('(any-hover: hover) and (any-pointer: fine)');
-let glowTarget = null;
-let glowFrame = 0;
-let pointerX = 0;
-let pointerY = 0;
-
-function clearCursorGlow() {
-  cancelAnimationFrame(glowFrame);
-  glowFrame = 0;
-  glowTarget?.classList.remove('is-pointed');
-  glowTarget = null;
-}
-
-const main = document.querySelector('main');
-main.addEventListener('pointermove', event => {
-  if (root.dataset.motion !== 'full' || !pointerMedia.matches || event.pointerType !== 'mouse') return;
-  const target = event.target.closest('.cursor-glow');
-  if (target !== glowTarget) {
-    clearCursorGlow();
-    glowTarget = target;
-  }
-  if (!target) return;
-
-  pointerX = event.clientX;
-  pointerY = event.clientY;
-  if (glowFrame) return;
-  glowFrame = requestAnimationFrame(() => {
-    glowFrame = 0;
-    const { left, top } = target.getBoundingClientRect();
-    target.style.setProperty('--glow-x', `${pointerX - left}px`);
-    target.style.setProperty('--glow-y', `${pointerY - top}px`);
-    target.classList.add('is-pointed');
-  });
-}, { passive: true });
-main.addEventListener('pointerleave', clearCursorGlow);
-pointerMedia.addEventListener('change', clearCursorGlow);
-
-new MutationObserver(() => {
-  if (root.dataset.motion === 'full') queueScrollProgress();
-  else clearCursorGlow();
-}).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
+new MutationObserver(queueScrollProgress).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
 queueScrollProgress();
 
 if ('IntersectionObserver' in window) {
   const enterObserver = new IntersectionObserver(entries => {
     for (const { target, isIntersecting } of entries) {
-      if (!isIntersecting) continue;
+      if (!isIntersecting || root.dataset.motion !== 'full') continue;
       enterObserver.unobserve(target);
-      if (root.dataset.motion === 'full' && !target.matches(':focus-within')) {
-        target.classList.add('scroll-enter');
-      }
+      if (!target.matches(':focus-within')) target.classList.add('scroll-enter');
     }
   }, { threshold: .12 });
 
-  for (const element of document.querySelectorAll('.project-card, .about-grid, .services-grid, .contact-panel, .order-cta')) {
-    const clearEnter = () => element.classList.remove('scroll-enter');
-    element.addEventListener('animationend', clearEnter);
-    element.addEventListener('animationcancel', clearEnter);
+  for (const element of document.querySelectorAll('.section-heading, .project-card, .services-grid li, .process-card')) {
     enterObserver.observe(element);
   }
 }
+
+const hoverPointer = matchMedia('(hover: hover) and (pointer: fine)');
+const pointerSurfaces = '.project-card, .process-card, .services-grid li, .experience-grid > div';
+let pointedSurface;
+let hoverFrame = 0;
+let clientX = 0;
+let clientY = 0;
+
+function clearPointer() {
+  pointedSurface?.removeAttribute('data-pointed');
+  pointedSurface = undefined;
+}
+
+document.querySelector('main').addEventListener('pointermove', event => {
+  if (event.pointerType === 'touch' || !hoverPointer.matches || root.dataset.motion !== 'full') return;
+
+  const surface = event.target.closest(pointerSurfaces);
+  if (surface !== pointedSurface) {
+    clearPointer();
+    pointedSurface = surface;
+  }
+  if (!surface) return;
+
+  clientX = event.clientX;
+  clientY = event.clientY;
+  if (hoverFrame) return;
+
+  hoverFrame = requestAnimationFrame(() => {
+    hoverFrame = 0;
+    if (!pointedSurface) return;
+    const rect = pointedSurface.getBoundingClientRect();
+    const x = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    const y = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+    pointedSurface.style.setProperty('--pointer-x', x);
+    pointedSurface.style.setProperty('--pointer-y', y);
+    pointedSurface.dataset.pointed = '';
+  });
+}, { passive: true });
+
+document.querySelector('main').addEventListener('pointerleave', clearPointer);
+hoverPointer.addEventListener('change', clearPointer);
+addEventListener('scroll', clearPointer, { passive: true });
+new MutationObserver(clearPointer).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
 
 if ('IntersectionObserver' in window) {
   const experience = document.querySelector('.experience-grid');
@@ -604,4 +649,52 @@ function countExperience(experience) {
     if (progress < 1) requestAnimationFrame(update);
   }
   requestAnimationFrame(update);
+}
+
+const hero = document.querySelector('.hero');
+let sceneRequested = false;
+
+function loadHeroScene() {
+  if (sceneRequested || root.dataset.motion !== 'full') return;
+  sceneRequested = true;
+  import('./signal-scene.js?v=20261214-atlas')
+    .then(({ mountSignalScene }) => mountSignalScene(hero))
+    .catch(error => console.warn('The portfolio scene is using its static poster.', error));
+}
+
+if ('IntersectionObserver' in window) {
+  let heroVisible = false;
+  function queueHeroScene() {
+    if (heroVisible) loadHeroScene();
+  }
+  new IntersectionObserver(([entry]) => {
+    heroVisible = entry.isIntersecting;
+    queueHeroScene();
+  }).observe(hero);
+  new MutationObserver(queueHeroScene).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
+} else {
+  loadHeroScene();
+}
+
+const locationSection = document.querySelector('.location-section');
+function loadLocationMap() {
+  import('./location-map.js?v=20261214-atlas')
+    .then(({ mountLocationMap }) => mountLocationMap(locationSection))
+    .catch(error => console.warn('The portfolio map is using its static poster.', error));
+}
+
+if ('IntersectionObserver' in window) {
+  const mapObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    mapObserver.disconnect();
+    loadLocationMap();
+  }, { rootMargin: '280px' });
+  mapObserver.observe(locationSection);
+
+  const techBand = document.querySelector('.tech-band');
+  new IntersectionObserver(([entry]) => {
+    techBand.toggleAttribute('data-in-view', entry.isIntersecting);
+  }).observe(techBand);
+} else {
+  loadLocationMap();
 }
