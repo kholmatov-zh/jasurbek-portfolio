@@ -1,5 +1,9 @@
 const translations = {
   "ru": {
+    "buildStoryHeading": "От кода до запуска",
+    "buildPublishing": "Публикация демо",
+    "buildProjectType": "Пиксельная стратегия",
+    "buildOpenProject": "Смотреть проект",
     "mapEarth": "Земля",
     "mapCountry": "Узбекистан",
     "mapRegion": "Наманганская область",
@@ -127,6 +131,10 @@ const translations = {
     "closeLabel": "Закрыть"
   },
   "en": {
+    "buildStoryHeading": "From code to launch",
+    "buildPublishing": "Publishing preview",
+    "buildProjectType": "Pixel-art strategy",
+    "buildOpenProject": "Explore the project",
     "mapEarth": "Earth",
     "mapCountry": "Uzbekistan",
     "mapRegion": "Namangan Region",
@@ -254,6 +262,10 @@ const translations = {
     "closeLabel": "Close"
   },
   "uz": {
+    "buildStoryHeading": "Koddan ishga tushirishgacha",
+    "buildPublishing": "Demo nashr etilmoqda",
+    "buildProjectType": "Piksel strategiyasi",
+    "buildOpenProject": "Loyihani ko‘rish",
     "mapEarth": "Yer",
     "mapCountry": "O‘zbekiston",
     "mapRegion": "Namangan viloyati",
@@ -421,6 +433,44 @@ if (root.dataset.motion === 'full') {
   }, { once: true });
 }
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+if (root.dataset.splash === 'active') {
+  const splash = document.querySelector('.site-splash');
+  const emblem = splash.querySelector('.splash-emblem');
+  const artwork = new Image();
+  const events = new AbortController();
+  const listener = { once: true, signal: events.signal };
+
+  const fadeAt = Number(root.dataset.splashFadeAt);
+  const cleanup = setTimeout(() => events.abort(), Math.max(0, fadeAt - performance.now()) + 270);
+
+  function dismissSplash() {
+    clearTimeout(cleanup);
+    events.abort();
+    delete root.dataset.splash;
+  }
+
+  for (const event of ['pointerdown', 'keydown', 'scroll']) {
+    addEventListener(event, dismissSplash, { ...listener, passive: true });
+  }
+  reducedMotion.addEventListener('change', dismissSplash, listener);
+  splash.style.setProperty('--splash-progress', '.32');
+  artwork.src = emblem.dataset.sprite;
+  const logoReady = artwork.decode().then(() => {
+    emblem.dataset.loaded = '';
+    splash.style.setProperty('--splash-progress', '.72');
+  });
+  const pageReady = document.readyState === 'complete'
+    ? Promise.resolve()
+    : new Promise(resolve => addEventListener('load', resolve, { once: true }));
+
+  Promise.allSettled([logoReady, pageReady]).then(() => {
+    if (root.dataset.splash !== 'active') return;
+    splash.style.setProperty('--splash-fill-duration', `${Math.max(0, fadeAt - performance.now())}ms`);
+    splash.style.setProperty('--splash-progress', '1');
+  });
+}
+
 
 const dialogTriggers = [
   ['order-dialog', 'open-order'],
@@ -697,4 +747,112 @@ if ('IntersectionObserver' in window) {
   }).observe(techBand);
 } else {
   loadLocationMap();
+}
+
+const buildStory = document.querySelector('.build-story');
+const buildTrack = buildStory.querySelector('.build-track');
+const buildFrame = buildStory.querySelector('.build-frame');
+const buildEditor = buildFrame.querySelector('.build-editor');
+const buildPreview = buildFrame.querySelector('.build-preview');
+const commitButton = buildEditor.querySelector('.build-commit');
+const codeWalker = document.createTreeWalker(buildEditor.querySelector('code'), NodeFilter.SHOW_TEXT);
+const codeSegments = [];
+let codeLength = 0;
+for (let segment = codeWalker.nextNode(); segment; segment = codeWalker.nextNode()) {
+  const full = segment.data;
+  codeSegments.push({ segment, full, start: codeLength });
+  codeLength += full.length;
+}
+
+const clampBuild = value => Math.max(0, Math.min(1, value));
+function buildEase(start, end, frame) {
+  const progress = clampBuild((frame - start) / (end - start));
+  return progress * progress * (3 - 2 * progress);
+}
+
+let buildTick = 0;
+let buildVisible = false;
+let priorBuildProgress = -1;
+let priorCharacterCount = -1;
+let focusBuildPreview = false;
+
+function buildScrollRange() {
+  const bounds = buildTrack.getBoundingClientRect();
+  const stickyTop = Number.parseFloat(getComputedStyle(buildFrame).top) || 0;
+  return { offset: stickyTop - bounds.top, distance: Math.max(1, bounds.height - buildFrame.offsetHeight) };
+}
+
+function drawBuildStory() {
+  buildTick = 0;
+  const { offset, distance } = buildScrollRange();
+  const progress = root.dataset.motion === 'full' ? clampBuild(offset / distance) : 1;
+  if (progress === priorBuildProgress) return;
+  if (focusBuildPreview && progress + .04 < priorBuildProgress) focusBuildPreview = false;
+  priorBuildProgress = progress;
+
+  const opening = buildEase(0, .28, progress);
+  const closeup = buildEase(.19, .48, progress);
+  const typing = clampBuild((progress - .29) / .34);
+  const cursor = buildEase(.62, .72, progress);
+  const pressing = buildEase(.705, .726, progress) * (1 - buildEase(.739, .755, progress));
+  const deploy = clampBuild((progress - .75) / .118);
+  const arrival = buildEase(.86, .95, progress);
+  const stage = progress < .75 ? 'editor' : progress < .872 ? 'loading' : 'preview';
+
+  buildFrame.toggleAttribute('data-build-folding', progress < .49);
+  buildFrame.style.setProperty('--build-open', opening);
+  buildFrame.style.setProperty('--build-lid', `${-106 + opening * 106}deg`);
+  buildFrame.style.setProperty('--build-zoom', closeup);
+  buildFrame.style.setProperty('--build-deck', 1 - buildEase(.22, .49, progress) * .85);
+  buildFrame.style.setProperty('--build-cursor', cursor);
+  buildFrame.style.setProperty('--build-press', pressing);
+  buildFrame.style.setProperty('--build-deploy', deploy);
+  buildFrame.style.setProperty('--build-preview', arrival);
+  if (buildFrame.dataset.buildStage !== stage) {
+    buildFrame.dataset.buildStage = stage;
+    buildEditor.inert = stage !== 'editor' || opening < .84;
+    buildPreview.inert = stage !== 'preview';
+  } else if (stage === 'editor') {
+    buildEditor.inert = opening < .84;
+  }
+
+  const count = Math.floor(codeLength * typing);
+  if (count !== priorCharacterCount && stage === 'editor') {
+    for (const { segment, full, start } of codeSegments) {
+      segment.data = full.slice(0, Math.max(0, count - start));
+    }
+    priorCharacterCount = count;
+    commitButton.disabled = count < codeLength;
+  }
+  if (focusBuildPreview && progress >= .895) {
+    focusBuildPreview = false;
+    buildPreview.querySelector('a').focus({ preventScroll: true });
+  }
+}
+
+function queueBuildStory() {
+  if (buildVisible && !buildTick) buildTick = requestAnimationFrame(drawBuildStory);
+}
+
+commitButton.addEventListener('click', () => {
+  const { offset, distance } = buildScrollRange();
+  focusBuildPreview = true;
+  buildFrame.focus({ preventScroll: true });
+  window.scrollBy({ top: distance * .96 - offset, behavior: 'smooth' });
+});
+
+buildStory.dataset.buildReady = '';
+drawBuildStory();
+addEventListener('scroll', queueBuildStory, { passive: true });
+addEventListener('pageshow', queueBuildStory);
+new MutationObserver(queueBuildStory).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
+if ('ResizeObserver' in window) new ResizeObserver(queueBuildStory).observe(buildTrack);
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([entry]) => {
+    buildVisible = entry.isIntersecting;
+    queueBuildStory();
+  }, { rootMargin: '170px' }).observe(buildTrack);
+} else {
+  buildVisible = true;
+  queueBuildStory();
 }

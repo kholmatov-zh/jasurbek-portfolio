@@ -6,10 +6,34 @@
   <meta name="theme-color" content="#080B09">
   <meta name="description" content="Jasurbek Kholmatov’s portfolio of mobile apps, websites, and AI experiments.">
   <title>Jasurbek Kholmatov — Portfolio</title>
-  <link rel="stylesheet" href="style.css?v=20261214-atlas">
-  <script src="app.js?v=20261214-atlas" defer></script>
+  <script>
+    if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const splashRoot = document.documentElement;
+      const duration = 5000;
+      const fade = 270;
+      splashRoot.dataset.splash = 'active';
+      splashRoot.dataset.splashFadeAt = performance.now() + duration - fade;
+      setTimeout(() => {
+        if (splashRoot.dataset.splash === 'active') splashRoot.dataset.splash = 'leaving';
+      }, duration - fade);
+      setTimeout(() => {
+        delete splashRoot.dataset.splash;
+        delete splashRoot.dataset.splashFadeAt;
+      }, duration);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css?v=20261214-splash5">
+  <script src="app.js?v=20261214-splash5" defer></script>
 </head>
 <body id="home">
+  <div class="site-splash" aria-hidden="true" hidden>
+    <div class="splash-content">
+      <div class="splash-emblem" data-sprite="assets/kholmatov-splash.webp">
+        <span class="signal-mark"></span>
+      </div>
+      <div class="splash-progress"><span></span></div>
+    </div>
+  </div>
   <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip" href="#main" data-i="skip">Skip to content</a>
   <header class="site-header">
@@ -80,6 +104,56 @@
           <li><span class="tech-icon dart" aria-hidden="true"></span>Dart</li>
           <li><span class="tech-icon javascript" aria-hidden="true"></span>JavaScript</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container content-section build-story" id="build" aria-labelledby="build-title">
+      <div class="section-heading">
+        <span class="signal-mark" aria-hidden="true"></span>
+        <h2 id="build-title" data-i="buildStoryHeading">From code to launch</h2>
+      </div>
+      <div class="build-track">
+        <div class="build-frame" data-build-stage="preview" tabindex="-1">
+          <div class="build-camera">
+            <div class="build-laptop">
+              <div class="build-lid">
+                <span class="build-lid-mark signal-mark" aria-hidden="true"></span>
+                <div class="build-display">
+                  <div class="build-editor" inert>
+                    <div class="build-editor-bar"><span aria-hidden="true">⌘</span> index.html</div>
+                    <pre class="build-code" aria-hidden="true"><code><span class="code-tag">&lt;article</span> class=<span class="code-string">"project"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;h2&gt;</span>CndPix<span class="code-tag">&lt;/h2&gt;</span>
+  <span class="code-tag">&lt;p&gt;</span>Pixel-art strategy<span class="code-tag">&lt;/p&gt;</span>
+  <span class="code-tag">&lt;a</span> href=<span class="code-string">"#cndpix"</span><span class="code-tag">&gt;</span>
+    Explore the project
+  <span class="code-tag">&lt;/a&gt;</span>
+<span class="code-tag">&lt;/article&gt;</span></code></pre>
+                    <div class="build-editor-footer">
+                      <button class="build-commit" type="button" disabled><span aria-hidden="true">↗</span> Commit</button>
+                      <span class="build-cursor" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="build-loading" aria-hidden="true">
+                    <p data-i="buildPublishing">Publishing preview</p>
+                    <div class="build-loader"></div>
+                  </div>
+                  <div class="build-preview">
+                    <div class="build-browser-bar" aria-hidden="true"><span></span><span>kholmatov.space / cndpix</span><span>↗</span></div>
+                    <div class="build-preview-site">
+                      <div class="build-preview-copy">
+                        <p data-i="buildProjectType">Pixel-art strategy</p>
+                        <strong>CndPix</strong>
+                        <a class="button primary" href="#cndpix"><span data-i="buildOpenProject">Explore the project</span><span aria-hidden="true">↗</span></a>
+                      </div>
+                      <img src="assets/cndpix-gameplay.webp" alt="" width="1800" height="831" loading="lazy">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="build-deck" aria-hidden="true"><div class="build-keys"></div><div class="build-touchpad"></div></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
