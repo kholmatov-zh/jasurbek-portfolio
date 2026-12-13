@@ -13,13 +13,7 @@
 
 ## Контакты
 
-- Telegram: https://t.me/khv31
-- WhatsApp: https://wa.me/79600110131
-- Email: holmatov_j@outlook.com
-- GitHub: https://github.com/kholmatov-zh
-
-## Локальный просмотр
-
-Запуск из корня проекта через `npm start`. По умолчанию сайт доступен на `http://127.0.0.1:4320`. Папка `dist` содержит готовую статическую версию.
-
-Three.js r187 хранится локально в `dist/vendor`. Используемые экспорты перечислены в импорте `dist/signal-scene.js`. Лицензия MIT прилагается к сборке. Логотипы технологий взяты из Devicon v2.17.0, лицензия находится в `dist/assets/technologies`. Источники и лицензии карты указаны в `dist/assets/location-map-LICENSE.txt`.
+- Telegram:
+- WhatsApp: 
+- Email: 
+- GitHub: 
